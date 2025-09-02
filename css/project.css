@@ -1,0 +1,150 @@
+/* === Back to Top Button === */
+.back-home a { 
+  font-size: 18px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+
+.back-home a:hover,
+.back-home a:focus {
+  color: #0056b3;
+  text-decoration: underline;
+  outline: none;
+}
+
+/* === Projects Page === */
+#projects {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.project {
+  background: #fff;
+  margin: 30px auto;
+  padding: 25px 30px;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.project:hover,
+.project:focus-within {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  outline: none;
+}
+
+.project iframe {
+  width: 100%;
+  height: 400px;
+  border-radius: 8px;
+  margin: 15px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  border: none;
+}
+
+.project h3 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  color: #004085;
+  font-weight: 700;
+}
+
+.project p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 0;
+}
+
+/* === Responsive for Tablets and Phones === */
+@media (max-width: 720px) {
+  #projects {
+    padding: 30px 10px;
+  }
+
+  .project {
+    padding: 20px 15px;
+    margin: 20px 10px;
+    max-width: 100%;
+  }
+
+  .project iframe {
+    height: 250px;
+  }
+
+  .project h3 {
+    font-size: 1.3rem;
+  }
+
+  .project p {
+    font-size: 14px;
+  }
+
+  .back-home a {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project {
+    padding: 18px 12px;
+    margin: 15px 8px;
+  }
+
+  .project iframe {
+    height: 200px;
+  }
+
+  .project h3 {
+    font-size: 1.2rem;
+  }
+
+  .project p {
+    font-size: 13px;
+  }
+
+  .back-home {
+    width: 40px;
+    height: 40px;
+  }
+
+  .back-home a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .project {
+    padding: 15px 10px;
+    margin: 12px 5px;
+  }
+
+  .project iframe {
+    height: 180px;
+  }
+
+  .project h3 {
+    font-size: 1rem;
+  }
+
+  .project p {
+    font-size: 12px;
+  }
+
+  .back-home {
+    width: 36px;
+    height: 36px;
+  }
+
+  .back-home a {
+    font-size: 13px;
+  }
+}
